@@ -1,3 +1,2 @@
-print("addition:", 5+6)
-print("subtraction:", 8-6)
-
+print("addition:", 5+9)
+print("subtraction:" , 17-6)
